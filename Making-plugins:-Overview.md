@@ -1,0 +1,1 @@
+If you want to make plugins for voxelctf_server you need basic orientation in Lua language. 
